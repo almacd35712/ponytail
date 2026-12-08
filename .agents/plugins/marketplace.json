@@ -8,8 +8,8 @@
       "name": "ponytail",
       "source": {
         "source": "url",
-        "url": "https://github.com/DietrichGebert/ponytail.git",
-        "ref": "v5.3.3"
+        "url": "https://github.com/almacd35712/ponytail.git",
+        "ref": "9e4c0333e44c611f4aa885b4ef6e16e71ee850bf"
       },
       "policy": {
         "installation": "AVAILABLE",
